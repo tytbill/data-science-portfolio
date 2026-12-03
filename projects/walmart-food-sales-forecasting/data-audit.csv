@@ -1,0 +1,4 @@
+window,first_day,last_day,day_count,complete_weeks,partial_weeks
+development,1,1855,1855,265,0
+holdout,1856,1939,84,12,0
+excluded_partial_week,1940,1941,2,0,1

@@ -18,7 +18,7 @@ I presented the Reservation module and explained how its extended entity–relat
 
 ## Run the example
 
-The portfolio includes a [small SQLite example](reservation_example.sql) with fictional records. It demonstrates the core booking relationships and uses a time-overlap query to check which rooms are available for a specified window.
+The [design notes](reservation-design.md) document the nine relations I presented. The [downloadable SQLite database](reservation_demo.sqlite) and [SQL source](reservation_example.sql) provide a portfolio implementation of that module with fictional records. The SQL demonstration includes a time-overlap query for active boarding rooms.
 
 From this folder, run the following command with the SQLite CLI:
 
@@ -26,6 +26,6 @@ From this folder, run the following command with the SQLite CLI:
 sqlite3 :memory: < reservation_example.sql
 ```
 
-Expected result is room `102`. Room `101` already has an overlapping confirmed booking. The query uses half-open time intervals, allowing one reservation to start when another ends. This example checks availability for reading. In a production system, a transaction or database constraint would also protect the booking write against concurrent reservations.
+Expected result is room `102`. Room `101` already has an overlapping confirmed booking. Room `103` is inactive, and room `201` is a daycare area. The query uses half-open time intervals, allowing a reservation to start when another ends. This example checks availability for reading. A production system would also need to protect the booking write against concurrency.
 
 [Back to portfolio](../../README.md)

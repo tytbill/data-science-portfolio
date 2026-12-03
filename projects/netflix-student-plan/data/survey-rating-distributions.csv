@@ -1,0 +1,91 @@
+question_group,item,rating,response_count
+attribute_importance,Monthly price,1,1
+attribute_importance,Monthly price,2,4
+attribute_importance,Monthly price,3,10
+attribute_importance,Monthly price,4,12
+attribute_importance,Monthly price,5,11
+attribute_importance,Monthly price,6,10
+attribute_importance,Monthly price,7,9
+attribute_importance,Monthly price,8,14
+attribute_importance,Monthly price,9,4
+attribute_importance,Monthly price,10,7
+attribute_importance,"Video quality (e.g., 1080p Full HD vs. 4K Ultra HD)",1,17
+attribute_importance,"Video quality (e.g., 1080p Full HD vs. 4K Ultra HD)",2,9
+attribute_importance,"Video quality (e.g., 1080p Full HD vs. 4K Ultra HD)",3,21
+attribute_importance,"Video quality (e.g., 1080p Full HD vs. 4K Ultra HD)",4,7
+attribute_importance,"Video quality (e.g., 1080p Full HD vs. 4K Ultra HD)",5,5
+attribute_importance,"Video quality (e.g., 1080p Full HD vs. 4K Ultra HD)",6,5
+attribute_importance,"Video quality (e.g., 1080p Full HD vs. 4K Ultra HD)",7,3
+attribute_importance,"Video quality (e.g., 1080p Full HD vs. 4K Ultra HD)",8,2
+attribute_importance,"Video quality (e.g., 1080p Full HD vs. 4K Ultra HD)",9,8
+attribute_importance,"Video quality (e.g., 1080p Full HD vs. 4K Ultra HD)",10,5
+attribute_importance,Number of simultaneous screens,1,0
+attribute_importance,Number of simultaneous screens,2,0
+attribute_importance,Number of simultaneous screens,3,9
+attribute_importance,Number of simultaneous screens,4,15
+attribute_importance,Number of simultaneous screens,5,14
+attribute_importance,Number of simultaneous screens,6,10
+attribute_importance,Number of simultaneous screens,7,14
+attribute_importance,Number of simultaneous screens,8,0
+attribute_importance,Number of simultaneous screens,9,6
+attribute_importance,Number of simultaneous screens,10,14
+attribute_importance,Absence of advertisements,1,9
+attribute_importance,Absence of advertisements,2,5
+attribute_importance,Absence of advertisements,3,15
+attribute_importance,Absence of advertisements,4,7
+attribute_importance,Absence of advertisements,5,7
+attribute_importance,Absence of advertisements,6,7
+attribute_importance,Absence of advertisements,7,8
+attribute_importance,Absence of advertisements,8,5
+attribute_importance,Absence of advertisements,9,7
+attribute_importance,Absence of advertisements,10,12
+attribute_importance,Offline download availability,1,13
+attribute_importance,Offline download availability,2,7
+attribute_importance,Offline download availability,3,18
+attribute_importance,Offline download availability,4,5
+attribute_importance,Offline download availability,5,13
+attribute_importance,Offline download availability,6,10
+attribute_importance,Offline download availability,7,4
+attribute_importance,Offline download availability,8,4
+attribute_importance,Offline download availability,9,0
+attribute_importance,Offline download availability,10,8
+attribute_importance,Content library richness (limited vs. full library access),1,0
+attribute_importance,Content library richness (limited vs. full library access),2,0
+attribute_importance,Content library richness (limited vs. full library access),3,9
+attribute_importance,Content library richness (limited vs. full library access),4,8
+attribute_importance,Content library richness (limited vs. full library access),5,12
+attribute_importance,Content library richness (limited vs. full library access),6,13
+attribute_importance,Content library richness (limited vs. full library access),7,17
+attribute_importance,Content library richness (limited vs. full library access),8,8
+attribute_importance,Content library richness (limited vs. full library access),9,5
+attribute_importance,Content library richness (limited vs. full library access),10,10
+subscription_intention,I am likely to subscribe to Netflix in the next 3 months.,1,10
+subscription_intention,I am likely to subscribe to Netflix in the next 3 months.,2,13
+subscription_intention,I am likely to subscribe to Netflix in the next 3 months.,3,2
+subscription_intention,I am likely to subscribe to Netflix in the next 3 months.,4,12
+subscription_intention,I am likely to subscribe to Netflix in the next 3 months.,5,12
+subscription_intention,I am likely to subscribe to Netflix in the next 3 months.,6,6
+subscription_intention,I am likely to subscribe to Netflix in the next 3 months.,7,8
+subscription_intention,I am likely to subscribe to Netflix in the next 3 months.,8,6
+subscription_intention,I am likely to subscribe to Netflix in the next 3 months.,9,7
+subscription_intention,I am likely to subscribe to Netflix in the next 3 months.,10,6
+subscription_intention,I would subscribe to Netflix if the price were lower.,1,0
+subscription_intention,I would subscribe to Netflix if the price were lower.,2,0
+subscription_intention,I would subscribe to Netflix if the price were lower.,3,0
+subscription_intention,I would subscribe to Netflix if the price were lower.,4,0
+subscription_intention,I would subscribe to Netflix if the price were lower.,5,10
+subscription_intention,I would subscribe to Netflix if the price were lower.,6,12
+subscription_intention,I would subscribe to Netflix if the price were lower.,7,14
+subscription_intention,I would subscribe to Netflix if the price were lower.,8,13
+subscription_intention,I would subscribe to Netflix if the price were lower.,9,17
+subscription_intention,I would subscribe to Netflix if the price were lower.,10,16
+subscription_intention,I would switch to Netflix if it better fit my needs.,1,0
+subscription_intention,I would switch to Netflix if it better fit my needs.,2,0
+subscription_intention,I would switch to Netflix if it better fit my needs.,3,0
+subscription_intention,I would switch to Netflix if it better fit my needs.,4,13
+subscription_intention,I would switch to Netflix if it better fit my needs.,5,12
+subscription_intention,I would switch to Netflix if it better fit my needs.,6,14
+subscription_intention,I would switch to Netflix if it better fit my needs.,7,12
+subscription_intention,I would switch to Netflix if it better fit my needs.,8,7
+subscription_intention,I would switch to Netflix if it better fit my needs.,9,13
+subscription_intention,I would switch to Netflix if it better fit my needs.,10,11

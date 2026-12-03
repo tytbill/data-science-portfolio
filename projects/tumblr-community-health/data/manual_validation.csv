@@ -1,0 +1,4 @@
+task,threshold,precision_pct,recall_pct,f1_pct,labeled_sample_size
+toxicity,0.5,86.7,68.4,76.5,300
+supportiveness,0.5,54.5,32.4,40.7,300
+conversation_health,60,93.5,10.9,19.5,300

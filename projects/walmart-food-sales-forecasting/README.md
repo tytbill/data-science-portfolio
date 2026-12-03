@@ -10,6 +10,8 @@ Can a next-week unit sales forecast improve a simulated stock target for a store
 
 The design uses the [M5 Forecasting Accuracy data](https://www.kaggle.com/competitions/m5-forecasting-accuracy/data). The team's preliminary eligibility audit retained 150 food products across four California stores, for 600 item–store series. Daily sales are to be aggregated into retail weeks. Eligibility is determined on the training period so that future unit sales cannot influence which products enter the evaluation.
 
+See the [data source and file guide](DATA.md) and the [calendar split audit](data-audit.csv). The audit verifies 265 complete development weeks, 12 complete holdout weeks, and two trailing days excluded because they fall in a partial week.
+
 ## Evaluation design
 
 1. Compare last-week, trailing four-week mean, and seasonal-naive baselines with regression and tree-based candidates.

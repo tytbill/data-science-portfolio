@@ -1,0 +1,8 @@
+predictor,coefficient,t_statistic,p_value
+Intercept,6.56,3.5,0.001
+Price importance,-0.22,-1.68,0.097
+Video quality importance,0.2,1.83,0.071
+Simultaneous screens,-0.09,-0.66,0.512
+Absence of ads,0.06,0.53,0.598
+Offline downloads,-0.21,-1.86,0.068
+Content library richness,0.02,0.13,0.894
