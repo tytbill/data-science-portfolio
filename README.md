@@ -1,17 +1,22 @@
-# Yutong Tang | Data Science & Analytics
+# Yutong Tang | Analytics Portfolio
 
-I'm a Master of Analytics student at UC Berkeley IEOR and a University of Rochester mathematics graduate. My projects cover text analytics, product research, data modeling, and forecasting.
-
-## University of Rochester
-
-| Project | Question | Evidence |
-| --- | --- | --- |
-| [Tumblr Community Health Analytics](projects/tumblr-community-health/README.md) | How can creators understand the quality of audience interactions? | Python scoring demonstration, aggregate results for 3,355 replies, and manual validation metrics |
-| [Netflix Student Plan Research](projects/netflix-student-plan/README.md) | Which plan features would make a student subscription worth testing? | Final team report, response distributions, and regression estimates from an 82-response study |
+I'm a Master of Analytics student at UC Berkeley IEOR and a University of Rochester mathematics graduate. I use Python, SQL, and statistical modeling for forecasting, operations, and product analytics.
 
 ## UC Berkeley
 
-| Project | Question | Evidence |
+| Project | What we built or tested | Result |
 | --- | --- | --- |
-| [Pet Care Reservation Database](projects/pet-care-reservations/README.md) | How can a pet-care business represent bookings, rooms, and related records? | Reservation design, SQL source, and downloadable SQLite database |
-| [Walmart Food Sales Forecasting](projects/walmart-food-sales-forecasting/README.md) | Can weekly sales forecasts improve a simulated stocking decision? | Project design for 600 item–store series, original data source, and a verified calendar split |
+| [Swipe to Gift](projects/swipe-to-gift/README.md) | Adaptive gift recommendations with swipe feedback and a recipient shortlist | **First place, Walmart Case Competition (Team Aisle 10)** |
+| [Walmart Food Sales Forecasting](projects/walmart-food-sales-forecasting/README.md) | Weekly sales forecasts and simulated stock targets for 600 item–store series | 32.19% test WAPE for Random Forest. Gradient Boosting cut simulated stocking loss by 6.96% at a 4:1 penalty ratio |
+| [Bundle Pricing Optimization](projects/bundle-pricing-optimization/README.md) | A smaller candidate menu for a mixed-integer pricing model | 77.4× median speedup and 99.19% mean profit retention across 30 synthetic markets |
+| [Microcredit and Insurance Risk Simulation](projects/risk-simulation/README.md) | Monte Carlo analysis of borrower states and an insurance reserve model | Checked simulations against theory and isolated the effect of premium changes |
+| [Pet Care Reservation Database](projects/pet-care-reservations/README.md) | SQL schema for bookings, rooms, and related records | Executable SQL and a SQLite sample database |
+
+## University of Rochester
+
+| Project | What we built or tested | Evidence |
+| --- | --- | --- |
+| [Tumblr Community Health Analytics](projects/tumblr-community-health/README.md) | Text analytics to help creators understand audience interactions | Python scoring demo and aggregate analysis of 3,355 replies |
+| [Netflix Student Plan Research](projects/netflix-student-plan/README.md) | Survey and regression analysis of student subscription features | Analysis of 82 responses and aggregate regression estimates |
+
+[LinkedIn](https://www.linkedin.com/in/yutong-tang-655205441/)

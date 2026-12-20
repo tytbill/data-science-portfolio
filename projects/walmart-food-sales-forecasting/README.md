@@ -1,27 +1,19 @@
 # Walmart Food Sales Forecasting
 
-*UC Berkeley · IEOR 242A · Team project design*
+*UC Berkeley IEOR 242A · Team 7 · Fall 2026*
 
-## Question
+We forecast next-week sales and tested how forecast choice affected simulated opening-stock targets. The final holdout covered 150 food items across four California stores, or 600 item–store series and 7,200 weekly observations.
 
-Can a next-week unit sales forecast improve a simulated stock target for a store and product?
+I worked with a teammate on forecasting features, time-ordered validation, and model comparisons. Features included lagged sales, rolling statistics, calendar events, and prior-week prices. The team compared simple and seasonal baselines with regularized regression and tree-based models on the same 12-week test window.
 
-## Data and scope
+| Forecast | Test WAPE | Change in simulated stocking loss at 4:1 vs. four-week mean |
+| --- | ---: | ---: |
+| Four-week mean | 33.98% | Baseline |
+| Random Forest | **32.19%** | −6.56% |
+| Gradient Boosting | 32.32% | **−6.96%** |
 
-The design uses the [M5 Forecasting Accuracy data](https://www.kaggle.com/competitions/m5-forecasting-accuracy/data). The team's preliminary eligibility audit retained 150 food products across four California stores, for 600 item–store series. Daily sales are to be aggregated into retail weeks. Eligibility is determined on the training period so that future unit sales cannot influence which products enter the evaluation.
+Random Forest was most accurate. Gradient Boosting produced the lowest simulated loss when a unit short cost four times as much as a leftover unit. Each model received its own residual-based stocking buffer, estimated on validation weeks before test scoring.
 
-See the [data source and file guide](DATA.md) and the [calendar split audit](data-audit.csv). The audit verifies 265 complete development weeks, 12 complete holdout weeks, and two trailing days excluded because they fall in a partial week.
-
-## Evaluation design
-
-1. Compare last-week, trailing four-week mean, and seasonal-naive baselines with regression and tree-based candidates.
-2. Construct features available before each forecast week and compare models on expanding time windows. Reserve a final 12-week holdout.
-3. Compare forecast error and bias. Convert each forecast to a simulated stock target using validation residuals and compare shortages and leftovers across multiple penalty ratios.
-
-My planned workstream covers feature engineering, baselines, time-based validation, and model comparison with another teammate.
-
-## Decision assumptions
-
-The data record observed sales. Stockouts may suppress those observations, and inventory, lead times, and actual stockout costs are unavailable. The stock-target exercise uses observed sales as a demand proxy, with hypothetical shortage-to-leftover penalty ratios. This case study currently documents the design and preliminary scope audit.
+Observed sales served as a demand proxy. The [M5 data](https://www.kaggle.com/competitions/m5-forecasting-accuracy/data) lack actual inventory, lead times, and stocking costs, so the loss estimates are scenario results. See the [data guide](DATA.md) and [calendar audit](data-audit.csv).
 
 [Back to portfolio](../../README.md)
